@@ -1,0 +1,23 @@
+/*Usamos el selector universal ya que queremos que todos los elementos se midan de la misma forma*/
+*{
+    box-sizing: border-box;
+}
+
+.box {
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    color: white;
+    font-size: 80px;
+    border: 10px solid black;
+    padding: 10px 20px 30px 40px;
+    margin: 20px 40px;
+}
+
+.m-30 {
+    margin: 60px;
+}
+/*Añadir redondez al borde => 100 = circulo perfecto*/
+.circle {
+    border-radius: 100px;
+}
